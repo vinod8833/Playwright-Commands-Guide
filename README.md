@@ -11,7 +11,7 @@ This is a demo project for Playwright end-to-end testing, showcasing various UI 
 
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
+   git clone git@github.com:vinod8833/Playwright-Commands-Guide.git
    cd Playwrite_Demo1
    ```
 
